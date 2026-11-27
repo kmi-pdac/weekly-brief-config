@@ -104,6 +104,64 @@
         "hydrogen port",
         "alternative marine fuel supply"
       ]
+    },
+    {
+      "category": "항만 개발·투자(Port development·Investment)",
+      "queries": [
+        "port expansion project",
+        "new container terminal",
+        "berth construction",
+        "port dredging project",
+        "terminal concession",
+        "port PPP",
+        "port investment plan",
+        "port masterplan",
+        "terminal stake acquisition",
+        "DP World terminal",
+        "APM Terminals investment",
+        "PSA terminal",
+        "Africa port concession",
+        "India port project"
+      ]
+    },
+    {
+      "category": "항만 운영·노동(Port operations·Labour)",
+      "queries": [
+        "berth productivity",
+        "dockworkers strike",
+        "port labour dispute",
+        "transshipment hub",
+        "port rail intermodal",
+        "port tariff increase",
+        "port call omission"
+      ]
+    },
+    {
+      "category": "항만·해운 정책·제도(Policy·Regulation)",
+      "queries": [
+        "IMO Net-Zero Framework",
+        "EU ETS shipping",
+        "FuelEU Maritime",
+        "USTR port fees",
+        "shipping tariffs",
+        "sanctions shadow fleet",
+        "port ownership national security",
+        "cabotage law",
+        "national port strategy",
+        "port authority reform",
+        "green port policy"
+      ]
+    },
+    {
+      "category": "해운시장(운임 외)(Shipping market)",
+      "queries": [
+        "charter market containership",
+        "carrier quarterly earnings",
+        "ship recycling",
+        "tanker demand outlook",
+        "LNG shipping demand",
+        "dry bulk market outlook"
+      ]
     }
   ],
   "media_sources": {
